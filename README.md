@@ -15,7 +15,8 @@ This is my collection of useful Python scripts for various tasks.
     cd python-scripts
     ```
 3. Run `uv sync` to install dependencies.
-4. Run the desired script using Python. For example:
+4. Rename `config.example.toml` to `config.toml` and modify it as needed.
+5. Run the desired script using Python. For example:
     ```bash
     uv run generate-qrcode.py --input='https://example.com'
     ```
